@@ -1,0 +1,99 @@
+{
+  "train_size": 8000,
+  "test_size": 2000,
+  "w2v_vocab_size": 11944,
+  "comparison": [
+    {
+      "Representation": "BoW (CountVectorizer)",
+      "Dim": 5000,
+      "Sparsity (%)": 99.65,
+      "Rep Fit (s)": 0.257,
+      "Clf Train (s)": 0.503,
+      "Accuracy": 0.856,
+      "Macro Precision": 0.8557,
+      "Macro Recall": 0.856,
+      "Macro F1": 0.8558,
+      "Test OOV Behaviour": "22.47% (ignored)"
+    },
+    {
+      "Representation": "TF-IDF (1-2 gram)",
+      "Dim": 5000,
+      "Sparsity (%)": 99.63,
+      "Rep Fit (s)": 0.925,
+      "Clf Train (s)": 0.626,
+      "Accuracy": 0.882,
+      "Macro Precision": 0.8816,
+      "Macro Recall": 0.882,
+      "Macro F1": 0.8817,
+      "Test OOV Behaviour": "22.47% (ignored)"
+    },
+    {
+      "Representation": "Word2Vec (CBOW avg)",
+      "Dim": 100,
+      "Sparsity (%)": 0.0,
+      "Rep Fit (s)": 1.959,
+      "Clf Train (s)": 0.403,
+      "Accuracy": 0.8205,
+      "Macro Precision": 0.8195,
+      "Macro Recall": 0.8205,
+      "Macro F1": 0.8197,
+      "Test OOV Behaviour": "7.92% (skipped/zero)"
+    },
+    {
+      "Representation": "Word2Vec (Skip-gram avg)",
+      "Dim": 100,
+      "Sparsity (%)": 0.0,
+      "Rep Fit (s)": 5.435,
+      "Clf Train (s)": 0.23,
+      "Accuracy": 0.8635,
+      "Macro Precision": 0.8631,
+      "Macro Recall": 0.8635,
+      "Macro F1": 0.8632,
+      "Test OOV Behaviour": "7.92% (skipped/zero)"
+    }
+  ],
+  "case_study_metrics": [
+    {
+      "Representation": "BoW (4k subset)",
+      "Test Accuracy": 0.854,
+      "Macro F1": 0.8537
+    },
+    {
+      "Representation": "TF-IDF (4k subset)",
+      "Test Accuracy": 0.866,
+      "Macro F1": 0.8656
+    },
+    {
+      "Representation": "Word2Vec SG (4k subset)",
+      "Test Accuracy": 0.867,
+      "Macro F1": 0.8667
+    }
+  ],
+  "top_tfidf_confusions": [
+    {
+      "True": "Business",
+      "Predicted": "Sci/Tech",
+      "Count": 61
+    },
+    {
+      "True": "Sci/Tech",
+      "Predicted": "Business",
+      "Count": 44
+    },
+    {
+      "True": "World",
+      "Predicted": "Business",
+      "Count": 27
+    },
+    {
+      "True": "Business",
+      "Predicted": "World",
+      "Count": 23
+    },
+    {
+      "True": "World",
+      "Predicted": "Sci/Tech",
+      "Count": 18
+    }
+  ]
+}
