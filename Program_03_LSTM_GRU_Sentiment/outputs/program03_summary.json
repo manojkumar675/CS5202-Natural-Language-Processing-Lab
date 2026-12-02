@@ -1,0 +1,230 @@
+{
+  "device": "cpu",
+  "splits": {
+    "train": 10000,
+    "val": 2000,
+    "test": 2000
+  },
+  "vocab_size": 15000,
+  "max_len": 160,
+  "pct_within_max_len": 44.16,
+  "length_stats": {
+    "mean": 234.0,
+    "median": 175,
+    "p75": 284,
+    "p90": 461,
+    "p95": 594,
+    "max": 1842
+  },
+  "oov_rates": {
+    "train": 3.42,
+    "val": 3.98,
+    "test": 4.34
+  },
+  "model_comparison": [
+    {
+      "Model": "Bi-LSTM",
+      "Parameters": 1026689,
+      "Best Epoch": 8,
+      "Total Train Time (s)": 698.79,
+      "Avg Epoch (s)": 87.34,
+      "Val Acc": 0.799,
+      "Test Acc": 0.801,
+      "Precision": 0.8237,
+      "Recall": 0.766,
+      "F1-Score": 0.7938,
+      "ROC-AUC": 0.8754,
+      "Gen Gap (Train-Test)": -0.0066
+    },
+    {
+      "Model": "Bi-GRU",
+      "Parameters": 1010049,
+      "Best Epoch": 7,
+      "Total Train Time (s)": 552.39,
+      "Avg Epoch (s)": 69.05,
+      "Val Acc": 0.826,
+      "Test Acc": 0.824,
+      "Precision": 0.8202,
+      "Recall": 0.83,
+      "F1-Score": 0.825,
+      "ROC-AUC": 0.9029,
+      "Gen Gap (Train-Test)": 0.0161
+    },
+    {
+      "Model": "TF-IDF + LogReg (Baseline)",
+      "Parameters": 15000,
+      "Best Epoch": 1,
+      "Total Train Time (s)": 5.92,
+      "Avg Epoch (s)": 5.92,
+      "Val Acc": 0.877,
+      "Test Acc": 0.8735,
+      "Precision": 0.8616,
+      "Recall": 0.89,
+      "F1-Score": 0.8756,
+      "ROC-AUC": 0.9482,
+      "Gen Gap (Train-Test)": 0.0647
+    }
+  ],
+  "lstm_history": {
+    "train_loss": [
+      0.6882,
+      0.6509,
+      0.6163,
+      0.578,
+      0.5832,
+      0.5413,
+      0.4877,
+      0.4446
+    ],
+    "val_loss": [
+      0.6843,
+      0.6392,
+      0.5955,
+      0.6904,
+      0.5505,
+      0.5713,
+      0.5095,
+      0.4736
+    ],
+    "train_acc": [
+      0.5339,
+      0.6155,
+      0.6628,
+      0.6967,
+      0.7018,
+      0.7261,
+      0.7696,
+      0.7944
+    ],
+    "val_acc": [
+      0.56,
+      0.635,
+      0.697,
+      0.66,
+      0.7285,
+      0.721,
+      0.739,
+      0.799
+    ],
+    "epoch_time": [
+      90.75,
+      94.46,
+      80.44,
+      80.19,
+      90.38,
+      93.15,
+      83.24,
+      86.14
+    ]
+  },
+  "gru_history": {
+    "train_loss": [
+      0.6916,
+      0.6812,
+      0.6377,
+      0.5631,
+      0.4958,
+      0.4301,
+      0.3747,
+      0.3256
+    ],
+    "val_loss": [
+      0.678,
+      0.6795,
+      0.5944,
+      0.5416,
+      0.4805,
+      0.4276,
+      0.4176,
+      0.4352
+    ],
+    "train_acc": [
+      0.5333,
+      0.5741,
+      0.6384,
+      0.7086,
+      0.7661,
+      0.8043,
+      0.8401,
+      0.863
+    ],
+    "val_acc": [
+      0.5605,
+      0.5645,
+      0.6815,
+      0.7295,
+      0.782,
+      0.804,
+      0.826,
+      0.8105
+    ],
+    "epoch_time": [
+      75.12,
+      73.34,
+      65.17,
+      69.27,
+      68.73,
+      67.0,
+      64.38,
+      69.35
+    ]
+  },
+  "custom_predictions": [
+    {
+      "Custom Review": "An extraordinary masterpiece with heartfelt performances and brilliant direction.",
+      "LSTM Prob(+)": 0.9593,
+      "LSTM Pred": "Positive",
+      "GRU Prob(+)": 0.9747,
+      "GRU Pred": "Positive"
+    },
+    {
+      "Custom Review": "A tedious, poorly written disaster that wasted every ounce of its talented cast.",
+      "LSTM Prob(+)": 0.1773,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.1787,
+      "GRU Pred": "Negative"
+    },
+    {
+      "Custom Review": "The movie was not good at all; the plot made no sense.",
+      "LSTM Prob(+)": 0.0831,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.116,
+      "GRU Pred": "Negative"
+    },
+    {
+      "Custom Review": "Not bad at all! I actually enjoyed the suspense and witty dialogue.",
+      "LSTM Prob(+)": 0.0901,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.2805,
+      "GRU Pred": "Negative"
+    },
+    {
+      "Custom Review": "Stunning visuals and memorable score, though the pacing dragged terribly in the second half.",
+      "LSTM Prob(+)": 0.6396,
+      "LSTM Pred": "Positive",
+      "GRU Prob(+)": 0.7151,
+      "GRU Pred": "Positive"
+    },
+    {
+      "Custom Review": "Oh brilliant, another two hours of wooden acting and pointless explosions. Truly unforgettable waste.",
+      "LSTM Prob(+)": 0.0327,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.0441,
+      "GRU Pred": "Negative"
+    },
+    {
+      "Custom Review": "I wanted to love this sequel, yet I could barely stay awake through the climax.",
+      "LSTM Prob(+)": 0.1217,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.1758,
+      "GRU Pred": "Negative"
+    },
+    {
+      "Custom Review": "Despite a slow start, the emotional finale completely won me over.",
+      "LSTM Prob(+)": 0.3212,
+      "LSTM Pred": "Negative",
+      "GRU Prob(+)": 0.2886,
+      "GRU Pred": "Negative"
+    }
+  ]
+}

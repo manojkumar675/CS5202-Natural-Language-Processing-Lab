@@ -1,0 +1,9 @@
+Custom Review,LSTM Prob(+),LSTM Pred,GRU Prob(+),GRU Pred
+An extraordinary masterpiece with heartfelt performances and brilliant direction.,0.9593,Positive,0.9747,Positive
+"A tedious, poorly written disaster that wasted every ounce of its talented cast.",0.1773,Negative,0.1787,Negative
+The movie was not good at all; the plot made no sense.,0.0831,Negative,0.116,Negative
+Not bad at all! I actually enjoyed the suspense and witty dialogue.,0.0901,Negative,0.2805,Negative
+"Stunning visuals and memorable score, though the pacing dragged terribly in the second half.",0.6396,Positive,0.7151,Positive
+"Oh brilliant, another two hours of wooden acting and pointless explosions. Truly unforgettable waste.",0.0327,Negative,0.0441,Negative
+"I wanted to love this sequel, yet I could barely stay awake through the climax.",0.1217,Negative,0.1758,Negative
+"Despite a slow start, the emotional finale completely won me over.",0.3212,Negative,0.2886,Negative
