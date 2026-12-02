@@ -1,7 +1,0 @@
-Sentence,NLTK Tokens,spaCy Tokens,NLTK Stems (Porter),NLTK WordNet Lemmas,spaCy Lemmas,spaCy Entities
-"URGENT! You have won a GBP 1,000 cash prize! Visit www.claim-reward.example now to claim.",14,16,"urgent gbp 1,000 cash prize visit url claim","urgent gbp 1,000 cash prize visit url claim","urgent win gbp 1,000 cash prize visit <","[('GBP 1,000', 'PRODUCT')]"
-"Hey, r u coming 2 university today? Prof. Sharma rescheduled the NLP lab to 2:30 PM.",16,16,hey r u come 2 univers today prof.,hey r u come 2 university today prof.,hey r u come 2 university today prof.,"[('2', 'CARDINAL'), ('today', 'DATE'), ('Sharma', 'PERSON'), ('NLP', 'ORG'), ('2:30 PM', 'TIME')]"
-Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121!,20,20,free entri 2 wkli comp win fa cup,free entry 2 wkly comp win fa cup,free entry 2 wkly comp win fa cup,"[('2', 'CARDINAL'), ('FA Cup', 'EVENT'), ('21st May 2005', 'DATE')]"
-"Sorry, I'll call later after my meeting at Infosys Bengaluru campus.",12,12,sorri 'll call later meet infosi bengaluru campu,sorry 'll call later meeting infosys bengaluru campus,sorry later meeting infosys bengaluru campus,"[('Infosys Bengaluru', 'ORG')]"
-Did you book the tickets or are we still waiting on confirmation?,12,12,book ticket still wait confirm,book ticket still wait confirmation,book ticket wait confirmation,[]
-"Yaar, aaj class cancel ho gayi kya? Pls msg me fast!!",11,11,yaar aaj class cancel ho gayi kya pl,yaar aaj class cancel ho gayi kya pls,yaar aaj class cancel ho gayi kya pls,"[('Yaar', 'ORG')]"
