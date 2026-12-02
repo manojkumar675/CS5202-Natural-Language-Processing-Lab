@@ -33,11 +33,11 @@
 - **Downloads:** `stanfordnlp/imdb` downloads automatically via Hugging Face `datasets`.
 
 ## F. Submission Requirements
-- Dataset subset used (`10,000` train / `2,000` val / `2,000` test reviews)
-- Code screenshots or executed notebook (`Program_03.ipynb`)
-- Output, learning curves, confusion matrix, and metric screenshots
-- Error analysis (truncated reviews, mixed sentiment, negation cases)
-- Short conclusion
+1. **Dataset subset used:** State the dataset name (Stanford AI Lab IMDb Movie Reviews via `stanfordnlp/imdb`) and the exact stratified partition sizes: `10,000` training, `2,000` validation, and `2,000` unseen test reviews (`random_state=42`, balanced `Negative`/`Positive`).
+2. **Code screenshots or executed notebook:** Submit the executed [`Program_03.ipynb`](./Program_03.ipynb) (or screenshots with visible execution counts) showing negation-retaining preprocessing (`n't` → `not`), training-only vocabulary construction (`10,000` tokens), sequence padding (`MAX_LEN = 160`), the `SentimentGRU` model, the early-stopping training loop, and evaluation/custom-review cells.
+3. **Output and metric screenshots:** Include visible outputs for the negation-retention check, padded shape `(10000, 160)`, epoch-by-epoch train/validation loss and accuracy logs (`94.03s` CPU runtime, best val accuracy `0.8390`), inline learning curves and confusion matrix, test metrics (`0.8325` accuracy, `0.8194` precision, `0.8530` recall, `0.8359` F1-score), sample misclassified reviews, and custom review predictions.
+4. **Error analysis:** Cite examples of correctly classified reviews (including direct negation `"not good at all"` → `0.4524` Negative) and misclassified test reviews, explaining likely causes such as truncation beyond `160` tokens, mixed/contrastive sentiment, sarcasm, and OOV tokens.
+5. **Short conclusion:** Summarize the final GRU sentiment classification outcome (`0.8325` accuracy and `0.8359` F1-score on the `2,000` unseen test reviews) and the impact of negation retention and early stopping.
 
 ## G. Result
 Trained for 8 epochs (`94.03s` on CPU, best validation accuracy `0.8390`), the best GRU checkpoint achieved **`0.8325`** accuracy, **`0.8194`** precision, **`0.8530`** recall, and **`0.8359`** F1-score on the `2,000` unseen test reviews, accurately classifying clear positive/negative and direct negation (`"not good at all"`) test sentences.

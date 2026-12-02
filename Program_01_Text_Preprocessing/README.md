@@ -34,11 +34,11 @@
 - **Downloads:** NLTK corpora (`punkt`, `punkt_tab`, `stopwords`, `wordnet`, `omw-1.4`, `averaged_perceptron_tagger_eng`), `en_core_web_sm`, and the UCI ZIP archive are fetched automatically with internet access.
 
 ## F. Submission Requirements
-- Dataset subset used
-- Code screenshots or executed notebook (`Program_01.ipynb`)
-- Output and metric screenshots
-- Error analysis (abbreviations, slang, noisy NER tags)
-- Short conclusion
+1. **Dataset subset used:** State the dataset name (UCI SMS Spam Collection), the full corpus count (`5,572` messages: `4,825` ham and `747` spam), and the stratified sample size (`500` messages, `random_state=42`) used for the NLTK vs spaCy comparison, noting that the full corpus was used for cleaning and the case study.
+2. **Code screenshots or executed notebook:** Submit the executed [`Program_01.ipynb`](./Program_01.ipynb) (or screenshots with visible execution counts) showing dataset loading, `clean_text()` normalization, NLTK tokenization/stop-word removal/Porter stemming, spaCy tokenization/lemmatization/POS/NER, and the case-study code.
+3. **Output screenshots:** Include visible outputs for raw vs cleaned text, NLTK vs spaCy token count reduction (`7,872 -> 4,650` vs `7,831 -> 4,197`), the 10-message preprocessing table, the 5-sentence POS/NER comparison, top 20 frequent words, and the University SMS Spam Audit results (top 20 ham/spam words and URL, promotional, and urgent action percentages).
+4. **Error analysis:** Document observations on how punctuation, URLs, and stop words behave after cleaning, and note remaining errors such as Porter stemming producing truncated non-words vs spaCy lemmas, unnormalized SMS slang (`u`, `ur`, `2`, `pls`) tagged as `PROPN`/`NNP`, and noisy NER spans.
+5. **Short conclusion:** Summarize in 2–3 sentences what text preprocessing achieved for standardizing noisy SMS data and separating `ham` from `spam` patterns.
 
 ## G. Result
 On the 500-message stratified sample, stop-word removal reduced NLTK tokens from `7,872` to `4,650` and spaCy tokens from `7,831` to `4,197`, with spaCy producing valid dictionary lemmas. In the case study across all `5,572` messages, `spam` exhibited much higher prevalence of URLs (`14.32%` vs `0.04%`), promotional words (`54.89%` vs `2.32%`), and urgent action words (`87.01%` vs `15.67%`).
