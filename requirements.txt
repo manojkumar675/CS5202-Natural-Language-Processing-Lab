@@ -1,0 +1,24 @@
+# Core scientific & data stack
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Program 1: Text Preprocessing (NLTK & spaCy)
+nltk>=3.8.1
+spacy>=3.7.0
+ucimlrepo>=0.0.7
+
+# Program 2: Classical & Distributed Word Representations
+datasets>=2.18.0
+gensim>=4.3.2
+
+# Program 3: Sequence Modelling (LSTM & GRU)
+torch>=2.2.0
+
+# Notebook execution & environment
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nbformat>=5.10.0
+nbclient>=0.10.0

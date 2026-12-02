@@ -1,0 +1,48 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large downloaded datasets, caches, and binary model checkpoints
+data/
+datasets_cache/
+hf_cache/
+nltk_data/
+.cache/
+*.zip
+*.tar.gz
+*.tgz
+*.gz
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.safetensors
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
