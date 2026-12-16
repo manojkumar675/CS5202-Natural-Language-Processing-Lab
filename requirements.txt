@@ -14,8 +14,11 @@ ucimlrepo>=0.0.7
 datasets>=2.18.0
 gensim>=4.3.2
 
-# Program 3: Sequence Modelling (LSTM & GRU)
+# Program 3 & 4: Deep Learning (LSTM/GRU & CNN/Attention)
 torch>=2.2.0
+
+# Program 5: Fine-Tuning BERT / DistilBERT
+transformers>=4.40.0
 
 # Notebook execution & environment
 jupyter>=1.0.0
