@@ -21,8 +21,11 @@ CS5202-Natural-Language-Processing-Lab/
 ├── Program_02_Word_Representations/
 │   ├── Program_02.ipynb
 │   └── README.md
-└── Program_03_LSTM_GRU_Sentiment/
-    ├── Program_03.ipynb
+├── Program_03_LSTM_GRU_Sentiment/
+│   ├── Program_03.ipynb
+│   └── README.md
+└── Program_04_CNN_Attention_Classification/
+    ├── Program_04.ipynb
     └── README.md
 ```
 
@@ -42,6 +45,10 @@ CS5202-Natural-Language-Processing-Lab/
    - Notebook: [`Program_03.ipynb`](./Program_03_LSTM_GRU_Sentiment/Program_03.ipynb) | Guide: [`README.md`](./Program_03_LSTM_GRU_Sentiment/README.md)  
    - IMDb movie reviews (`10,000` train / `2,000` val / `2,000` test), negation-retaining cleaning, training-only vocabulary, sequence padding, PyTorch Embedding + GRU with dropout & early stopping, learning curves, confusion matrix, error inspection, and custom review testing.
 
+4. **Program 4 — CNN and Attention Mechanisms for Text Classification**  
+   - Notebook: [`Program_04.ipynb`](./Program_04_CNN_Attention_Classification/Program_04.ipynb) | Guide: [`README.md`](./Program_04_CNN_Attention_Classification/README.md)  
+   - AG News (`12,000` train / `2,000` val / `2,000` test), multi-kernel `TextCNN` vs `BiGRU + Attention` comparison (accuracy, macro F1, training time, confusion matrices), and token-level attention & n-gram interpretability.
+
 ---
 
 ## Setup and Execution
@@ -52,4 +59,4 @@ python -m spacy download en_core_web_sm
 jupyter notebook
 ```
 
-All notebooks can be opened directly in Jupyter Notebook or Google Colab (`SEED = 42`, CPU-compatible; uses CUDA automatically if available in Program 3).
+All notebooks can be opened directly in Jupyter Notebook or Google Colab (`SEED = 42`, CPU-compatible; uses CUDA automatically if available in Programs 3 and 4).
